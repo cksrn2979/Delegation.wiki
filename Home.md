@@ -18,3 +18,10 @@ Welcome to the Delegation wiki!
 	    }
 
     }
+
+
+MyStack 클래스는 ArrayList를 상속 받고 있다.
+상속관계는 is kind of 관계가 성립 되어야한다.
+만약 이 관계가 성립되지 않을 때에는 불필요한 속성값들이 상속된다.
+Stack 개념은 처음 들어 간 것은 마지막으로 나와야 한다(FILO)
+하지만 ArrayList는 단순 배열이기 때문에 상속관계는 성립되지 않는다.
