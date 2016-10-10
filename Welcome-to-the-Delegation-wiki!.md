@@ -27,3 +27,22 @@ Stack is kind of ArrayList는 성립되지 않는 것이다.
 <br>
 이렇듯 is kind of 관계가 성립되지 않은 상태에서 상속을 받았기 때문에<br>
 MyStack 클래스는 불필요한 ArrayList 클래스의 필드,메소드를 상속받는다.<br>
+
+
+
+    package code2_10;
+ 
+    import java.util.ArrayList;
+
+    public class MyStack{
+	    ArrayList <String> array=new ArrayList<String>();
+	
+   	    public void push(String element){
+		    array.add(element);
+ 	    }
+	
+	    public String pop(){
+		    return array.remove(array.size()-1);
+	    }
+
+    }
