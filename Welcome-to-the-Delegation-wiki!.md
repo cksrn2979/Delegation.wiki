@@ -1,6 +1,3 @@
-Welcome to the Delegation wiki!
-
-
 <b>before 브랜치의 MyStack.java</b>
 
     package code2_10;
