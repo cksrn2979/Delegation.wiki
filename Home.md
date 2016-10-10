@@ -5,16 +5,16 @@ Welcome to the Delegation wiki!
 
 package code2_10;
 
-import java.util.ArrayList;
+    import java.util.ArrayList;
 
-public class MyStack<String> extends ArrayList<String> {
+    public class MyStack<String> extends ArrayList<String> {
 	
-	public void push(String element){
-		add(element);
-	}
+	    public void push(String element){
+	    	add(element);
+	    }
 	
-	public String pop(){
+	    public String pop(){
 		return remove(size()-1);
-	}
+	    }
 
-}
+    }
