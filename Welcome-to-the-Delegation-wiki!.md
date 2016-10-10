@@ -29,7 +29,9 @@ Stack is kind of ArrayList는 성립되지 않는 것이다.
 MyStack 클래스는 불필요한 ArrayList 클래스의 필드,메소드를 상속받는다.<br>
 
 이와 같은 이유로 상속이 아닌 위임(Delegation) 사용 한다.<br>
-<br>
+<br><br><br>
+
+
 <b>after 브랜치의 MyStack.java</b>
 
 
@@ -50,3 +52,8 @@ MyStack 클래스는 불필요한 ArrayList 클래스의 필드,메소드를 상
 	    }
 
     }
+
+이와 같이 MyStack 클래스는 ArrayList를 상속 받지 않는다.<br>
+클래스의 필드값으로 ArrayList를 선언하고,<br>
+Stack에 필요한 메소드만을 사용하여 MyStack을 구현한다.<br>
+이럴경우 불필요한 메소드의 상속을 막을 수 있다.<br>
